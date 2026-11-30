@@ -1,1 +1,1 @@
-# MOF_Inverse_Design_with_GA-Manual_Optimization
+In this work, the genetic algorithm waa used for MOFs automatic design. 
